@@ -105,7 +105,6 @@ export default function OrderPage() {
         handler: async function (response: any) {
           try {
             // 4. Verify Payment
-            const API_URL = process.env.NEXT_PUBLIC_API_URL || "http://localhost:5000";
             const verifyRes = await fetch(`${API_URL}/api/orders/verify-payment`, {
               method: "POST",
               headers: {
